@@ -10,3 +10,8 @@ http://ruder.io/deep-learning-nlp-best-practices/
 Toward Data Science
 
 https://medium.com/towards-data-science
+
+
+Hugo Larochelle's lecture on Machine Learning
+
+https://www.youtube.com/watch?v=SGZ6BttHMPw
