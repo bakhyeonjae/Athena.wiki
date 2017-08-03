@@ -4,4 +4,5 @@ https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-de
 
 
 Deep learning for NLP Best practices
+
 http://ruder.io/deep-learning-nlp-best-practices/
